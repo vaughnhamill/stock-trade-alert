@@ -383613,7 +383613,11 @@
       "sell_time": "2026-02-26T15:49:00-05:00",
       "buy_score": 0.5909265954645673,
       "position_size_pct": 0.05,
-      "selected_symbol": "MANTLE/USD"
+      "selected_symbol": "MANTLE/USD",
+      "sell_price": 0.6385,
+      "actual_return": -0.012527064645839772,
+      "evaluation_time": "2026-11-30T22:47:55.406510-05:00",
+      "outcome": "loss"
     },
     "features": {
       "1m": {
@@ -383911,7 +383915,7 @@
         "mom_roll_std_6": 0.006778323293165193
       }
     },
-    "status": "pending"
+    "status": "completed"
   },
   {
     "trade_id": "f1207a402867d1fbebaf96f44fb2bcf4",
