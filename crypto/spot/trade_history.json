@@ -531493,7 +531493,11 @@
       "sell_time": "2026-12-05T13:57:00-05:00",
       "buy_score": 0.9187702628117923,
       "position_size_pct": 0.05,
-      "selected_symbol": "VVV/USD"
+      "selected_symbol": "VVV/USD",
+      "sell_price": 23.7281,
+      "actual_return": -0.0005475736170606301,
+      "evaluation_time": "2026-12-05T19:36:45.054864-05:00",
+      "outcome": "loss"
     },
     "features": {
       "1m": {
@@ -531791,6 +531795,6 @@
         "mom_roll_std_6": 1.0285666583487252
       }
     },
-    "status": "pending"
+    "status": "completed"
   }
 ]
