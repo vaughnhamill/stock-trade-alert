@@ -531809,7 +531809,11 @@
       "sell_time": "2026-12-06T03:54:30-05:00",
       "buy_score": 0.527557239597838,
       "position_size_pct": 0.05,
-      "selected_symbol": "CC/USD"
+      "selected_symbol": "CC/USD",
+      "sell_price": 0.07178499999999999,
+      "actual_return": 0.009208491494446632,
+      "evaluation_time": "2026-12-06T12:18:02.159517-05:00",
+      "outcome": "profitable"
     },
     "features": {
       "1m": {
@@ -532107,7 +532111,7 @@
         "mom_roll_std_6": 0.0020281888472230515
       }
     },
-    "status": "pending"
+    "status": "completed"
   },
   {
     "trade_id": "bb0ad63113aee372f9b1369185b7a084",
