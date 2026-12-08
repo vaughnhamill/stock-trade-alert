@@ -532441,7 +532441,11 @@
       "sell_time": "2026-12-07T11:32:00-05:00",
       "buy_score": 0.5410184061305068,
       "position_size_pct": 0.05,
-      "selected_symbol": "PEARL/USD"
+      "selected_symbol": "PEARL/USD",
+      "sell_price": 1.4769,
+      "actual_return": 0.014424067587059641,
+      "evaluation_time": "2026-12-08T00:15:24.820326-05:00",
+      "outcome": "profitable"
     },
     "features": {
       "1m": {
@@ -532739,7 +532743,7 @@
         "mom_roll_std_6": 0.019512628389496616
       }
     },
-    "status": "pending"
+    "status": "completed"
   },
   {
     "trade_id": "0419ab788ecb40905cb8d62cb515bf3f",
