@@ -532757,7 +532757,11 @@
       "sell_time": "2026-12-08T06:10:00-05:00",
       "buy_score": 0.5050894470116055,
       "position_size_pct": 0.05,
-      "selected_symbol": "MORPHO/USD"
+      "selected_symbol": "MORPHO/USD",
+      "sell_price": 1.352,
+      "actual_return": 0.011143519557250868,
+      "evaluation_time": "2026-12-08T11:57:50.511459-05:00",
+      "outcome": "profitable"
     },
     "features": {
       "1m": {
@@ -533055,7 +533059,7 @@
         "mom_roll_std_6": 0.022629427743537267
       }
     },
-    "status": "pending"
+    "status": "completed"
   },
   {
     "trade_id": "a796c2902d457103d41f6c3f22ce1bb0",
