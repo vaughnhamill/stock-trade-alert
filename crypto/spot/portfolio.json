@@ -1,6 +1,6 @@
 [
   {
-    "portfolio_size": 9545.600214117445,
+    "portfolio_size": 9550.91879325103,
     "trades": [
       {
         "trade_id": "5cb67f6c8bfc993cb5bb6ed8b02196ba",
@@ -8451,6 +8451,11 @@
         "trade_id": "ecccba3eda8aef6ab7c952b4f4bb2d4c",
         "entry_time": "2026-12-07T11:13:19.796883-05:00",
         "p&l": 6.879357716341247
+      },
+      {
+        "trade_id": "0419ab788ecb40905cb8d62cb515bf3f",
+        "entry_time": "2026-12-08T00:09:26.790147-05:00",
+        "p&l": 5.318579133585791
       }
     ],
     "reset_timestamp": "2025-08-08T08:27:12.903526-04:00"
