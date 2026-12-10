@@ -533389,7 +533389,11 @@
       "sell_time": "2026-12-09T11:01:00-05:00",
       "buy_score": 0.4519283153167879,
       "position_size_pct": 0.05,
-      "selected_symbol": "POL/USD"
+      "selected_symbol": "POL/USD",
+      "sell_price": 0.06255,
+      "actual_return": 0.0012806146950535735,
+      "evaluation_time": "2026-12-10T00:49:08.378547-05:00",
+      "outcome": "break_even"
     },
     "features": {
       "1m": {
@@ -533687,6 +533691,6 @@
         "mom_roll_std_6": 0.00048294927269848926
       }
     },
-    "status": "pending"
+    "status": "completed"
   }
 ]
