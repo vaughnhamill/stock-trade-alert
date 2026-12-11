@@ -533705,7 +533705,11 @@
       "sell_time": "2026-12-10T17:14:00-05:00",
       "buy_score": 0.5824062823802344,
       "position_size_pct": 0.05,
-      "selected_symbol": "ALGO/USD"
+      "selected_symbol": "ALGO/USD",
+      "sell_price": 0.09979,
+      "actual_return": -0.00219978002199778,
+      "evaluation_time": "2026-12-11T06:32:53.525764-05:00",
+      "outcome": "loss"
     },
     "features": {
       "1m": {
@@ -534003,7 +534007,7 @@
         "mom_roll_std_6": 0.0007877478445965905
       }
     },
-    "status": "pending"
+    "status": "completed"
   },
   {
     "trade_id": "221a530ab59d02a81a152781a553894e",
