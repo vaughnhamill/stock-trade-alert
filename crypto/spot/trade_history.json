@@ -534645,7 +534645,11 @@
       "sell_time": "2026-12-12T21:05:00-05:00",
       "buy_score": 0.49773148315617716,
       "position_size_pct": 0.05,
-      "selected_symbol": "QNT/USD"
+      "selected_symbol": "QNT/USD",
+      "sell_price": 120.45,
+      "actual_return": -0.0075801268847326495,
+      "evaluation_time": "2026-12-13T03:44:06.834019-05:00",
+      "outcome": "loss"
     },
     "features": {
       "1m": {
@@ -534943,6 +534947,6 @@
         "mom_roll_std_6": 0.7958308027883187
       }
     },
-    "status": "pending"
+    "status": "completed"
   }
 ]
