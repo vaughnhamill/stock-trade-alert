@@ -535273,7 +535273,11 @@
       "sell_time": "2026-12-14T11:52:30-05:00",
       "buy_score": 0.6401879370977258,
       "position_size_pct": 0.05,
-      "selected_symbol": "TAO/USD"
+      "selected_symbol": "TAO/USD",
+      "sell_price": 152.51999999999998,
+      "actual_return": -0.0339498353179631,
+      "evaluation_time": "2026-12-15T06:52:34.584445-05:00",
+      "outcome": "loss"
     },
     "features": {
       "1m": {
@@ -535571,6 +535575,6 @@
         "mom_roll_std_6": 0.5245728420977748
       }
     },
-    "status": "pending"
+    "status": "completed"
   }
 ]
