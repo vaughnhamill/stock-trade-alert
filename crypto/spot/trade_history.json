@@ -535589,7 +535589,11 @@
       "sell_time": "2026-12-16T00:55:00-05:00",
       "buy_score": 0.5361008448416135,
       "position_size_pct": 0.05,
-      "selected_symbol": "LTC/USD"
+      "selected_symbol": "LTC/USD",
+      "sell_price": 42.357,
+      "actual_return": -0.01004978147568186,
+      "evaluation_time": "2026-12-16T11:20:15.604335-05:00",
+      "outcome": "loss"
     },
     "features": {
       "1m": {
@@ -535887,6 +535891,6 @@
         "mom_roll_std_6": 0.3651498322606585
       }
     },
-    "status": "pending"
+    "status": "completed"
   }
 ]
