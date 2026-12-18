@@ -535905,7 +535905,11 @@
       "sell_time": "2026-12-18T13:43:00-05:00",
       "buy_score": 0.5180650194938425,
       "position_size_pct": 0.05,
-      "selected_symbol": "XMR/USD"
+      "selected_symbol": "XMR/USD",
+      "sell_price": 364.06,
+      "actual_return": -0.001727494584441568,
+      "evaluation_time": "2026-12-18T15:59:43.142010-05:00",
+      "outcome": "loss"
     },
     "features": {
       "1m": {
@@ -536203,7 +536207,7 @@
         "mom_roll_std_6": 4.7088742462147675
       }
     },
-    "status": "pending"
+    "status": "completed"
   },
   {
     "trade_id": "701fc071dc1afd203b56f883cc610cf2",
