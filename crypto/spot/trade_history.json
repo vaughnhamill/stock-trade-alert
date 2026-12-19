@@ -536853,7 +536853,11 @@
       "sell_time": "2026-12-19T07:01:30-05:00",
       "buy_score": 0.527214321429001,
       "position_size_pct": 0.05,
-      "selected_symbol": "SKY/USD"
+      "selected_symbol": "SKY/USD",
+      "sell_price": 0.04784,
+      "actual_return": 0.02375347742349668,
+      "evaluation_time": "2026-12-19T10:51:01.495194-05:00",
+      "outcome": "profitable"
     },
     "features": {
       "1m": {
@@ -537151,7 +537155,7 @@
         "mom_roll_std_6": 0.00036383604366067173
       }
     },
-    "status": "pending"
+    "status": "completed"
   },
   {
     "trade_id": "7633f7dd64c9f2fab321fe5de4dd8a2e",
