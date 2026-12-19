@@ -536537,7 +536537,11 @@
       "sell_time": "2026-12-19T01:15:00-05:00",
       "buy_score": 0.5056834112514149,
       "position_size_pct": 0.05,
-      "selected_symbol": "PEPE/USD"
+      "selected_symbol": "PEPE/USD",
+      "sell_price": 4.07e-06,
+      "actual_return": 0.022613065326633163,
+      "evaluation_time": "2026-12-19T06:02:11.329679-05:00",
+      "outcome": "profitable"
     },
     "features": {
       "1m": {
@@ -536835,7 +536839,7 @@
         "mom_roll_std_6": 4.457203906785748e-08
       }
     },
-    "status": "pending"
+    "status": "completed"
   },
   {
     "trade_id": "8386b8a98fdd45ccad8e41c06673a98f",
