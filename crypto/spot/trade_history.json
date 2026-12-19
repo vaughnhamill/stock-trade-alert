@@ -536221,7 +536221,11 @@
       "sell_time": "2026-12-18T17:45:30-05:00",
       "buy_score": 0.7708668363911011,
       "position_size_pct": 0.05,
-      "selected_symbol": "PUMP/USD"
+      "selected_symbol": "PUMP/USD",
+      "sell_price": 0.002767,
+      "actual_return": 0.008381924198250736,
+      "evaluation_time": "2026-12-18T19:18:21.325505-05:00",
+      "outcome": "profitable"
     },
     "features": {
       "1m": {
@@ -536519,7 +536523,7 @@
         "mom_roll_std_6": 1.7382941830038422e-05
       }
     },
-    "status": "pending"
+    "status": "completed"
   },
   {
     "trade_id": "589dfd75303607458d8f6977cae882c8",
