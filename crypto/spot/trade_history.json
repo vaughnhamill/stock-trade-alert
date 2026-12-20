@@ -538117,7 +538117,11 @@
       "sell_time": "2026-12-20T13:20:00-05:00",
       "buy_score": 0.4853043486207239,
       "position_size_pct": 0.05,
-      "selected_symbol": "NIGHT/USD"
+      "selected_symbol": "NIGHT/USD",
+      "sell_price": 0.04108,
+      "actual_return": 0.00048709206039939567,
+      "evaluation_time": "2026-12-20T16:11:25.094784-05:00",
+      "outcome": "break_even"
     },
     "features": {
       "1m": {
@@ -538415,6 +538419,6 @@
         "mom_roll_std_6": 0.0002685330519694337
       }
     },
-    "status": "pending"
+    "status": "completed"
   }
 ]
