@@ -537485,7 +537485,11 @@
       "sell_time": "2026-12-19T23:32:00-05:00",
       "buy_score": 0.5446988223091005,
       "position_size_pct": 0.05,
-      "selected_symbol": "ICP/USD"
+      "selected_symbol": "ICP/USD",
+      "sell_price": 1.5226,
+      "actual_return": -0.03222525900972476,
+      "evaluation_time": "2026-12-20T02:05:42.509536-05:00",
+      "outcome": "loss"
     },
     "features": {
       "1m": {
@@ -537783,6 +537787,6 @@
         "mom_roll_std_6": 0.022077447014242108
       }
     },
-    "status": "pending"
+    "status": "completed"
   }
 ]
