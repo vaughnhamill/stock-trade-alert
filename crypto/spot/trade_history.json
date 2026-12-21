@@ -538433,7 +538433,11 @@
       "sell_time": "2026-12-21T01:33:30-05:00",
       "buy_score": 0.5084788253286701,
       "position_size_pct": 0.05,
-      "selected_symbol": "PIEVERSE/USD"
+      "selected_symbol": "PIEVERSE/USD",
+      "sell_price": 3.82475,
+      "actual_return": 0.002056642825329433,
+      "evaluation_time": "2026-12-21T10:47:38.862167-05:00",
+      "outcome": "break_even"
     },
     "features": {
       "1m": {
@@ -538731,6 +538735,6 @@
         "mom_roll_std_6": 0.13735591723693522
       }
     },
-    "status": "pending"
+    "status": "completed"
   }
 ]
