@@ -539381,7 +539381,11 @@
       "sell_time": "2026-12-23T13:05:00-05:00",
       "buy_score": 0.6093942921496782,
       "position_size_pct": 0.05,
-      "selected_symbol": "ONDO/USD"
+      "selected_symbol": "ONDO/USD",
+      "sell_price": 0.15787,
+      "actual_return": 0.0047734215885947085,
+      "evaluation_time": "2026-12-23T17:38:58.746406-05:00",
+      "outcome": "break_even"
     },
     "features": {
       "1m": {
@@ -539679,6 +539683,6 @@
         "mom_roll_std_6": 0.002121930724599737
       }
     },
-    "status": "pending"
+    "status": "completed"
   }
 ]
