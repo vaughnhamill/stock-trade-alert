@@ -539697,7 +539697,11 @@
       "sell_time": "2026-12-24T07:14:00-05:00",
       "buy_score": 0.6246447683573134,
       "position_size_pct": 0.05,
-      "selected_symbol": "ENA/USD"
+      "selected_symbol": "ENA/USD",
+      "sell_price": 0.13283,
+      "actual_return": 0.01957322689591646,
+      "evaluation_time": "2026-12-24T12:04:34.713663-05:00",
+      "outcome": "profitable"
     },
     "features": {
       "1m": {
@@ -539995,6 +539999,6 @@
         "mom_roll_std_6": 0.0015101180969270716
       }
     },
-    "status": "pending"
+    "status": "completed"
   }
 ]
