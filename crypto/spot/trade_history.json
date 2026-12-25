@@ -540013,7 +540013,11 @@
       "sell_time": "2026-12-24T17:33:30-05:00",
       "buy_score": 0.49147472351532356,
       "position_size_pct": 0.05,
-      "selected_symbol": "LIGHTER/USD"
+      "selected_symbol": "LIGHTER/USD",
+      "sell_price": 2.5065,
+      "actual_return": 0.02389705882352941,
+      "evaluation_time": "2026-12-24T21:41:05.500960-05:00",
+      "outcome": "profitable"
     },
     "features": {
       "1m": {
@@ -540311,6 +540315,6 @@
         "mom_roll_std_6": 0.031492327107831564
       }
     },
-    "status": "pending"
+    "status": "completed"
   }
 ]
