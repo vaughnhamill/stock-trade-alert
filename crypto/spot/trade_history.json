@@ -540645,7 +540645,11 @@
       "sell_time": "2026-12-29T13:11:00-05:00",
       "buy_score": 0.517242885754794,
       "position_size_pct": 0.05,
-      "selected_symbol": "ZEC/USD"
+      "selected_symbol": "ZEC/USD",
+      "sell_price": 863.51,
+      "actual_return": 0.0015309850496989484,
+      "evaluation_time": "2026-12-29T18:10:25.156472-05:00",
+      "outcome": "break_even"
     },
     "features": {
       "1m": {
@@ -540943,6 +540947,6 @@
         "mom_roll_std_6": 10.174803519806419
       }
     },
-    "status": "pending"
+    "status": "completed"
   }
 ]
