@@ -540961,7 +540961,11 @@
       "sell_time": "2026-12-30T12:10:00-05:00",
       "buy_score": 0.5284457679256255,
       "position_size_pct": 0.05,
-      "selected_symbol": "JST/USD"
+      "selected_symbol": "JST/USD",
+      "sell_price": 0.18901,
+      "actual_return": -0.028376085950753083,
+      "evaluation_time": "2026-12-30T13:33:58.795152-05:00",
+      "outcome": "loss"
     },
     "features": {
       "1m": {
@@ -541259,6 +541263,6 @@
         "mom_roll_std_6": 0.0010891602269638304
       }
     },
-    "status": "pending"
+    "status": "completed"
   }
 ]
