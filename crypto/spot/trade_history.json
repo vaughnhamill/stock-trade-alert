@@ -541593,7 +541593,11 @@
       "sell_time": "2027-01-01T12:59:00-05:00",
       "buy_score": 0.879569024773682,
       "position_size_pct": 0.05,
-      "selected_symbol": "PUMP/USD"
+      "selected_symbol": "PUMP/USD",
+      "sell_price": 0.003832,
+      "actual_return": -0.007253886010362758,
+      "evaluation_time": "2027-01-01T18:18:47.007774-05:00",
+      "outcome": "loss"
     },
     "features": {
       "1m": {
@@ -541891,6 +541895,6 @@
         "mom_roll_std_6": 5.529104810003141e-05
       }
     },
-    "status": "pending"
+    "status": "completed"
   }
 ]
